@@ -1,0 +1,6 @@
+{
+  "name": "XB TUNNEL",
+  "description": "XB TUNNEL Pro - Client VPN SSH-Payload haute performance. Powered by @kcorp-tech.",
+  "permissions": [],
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

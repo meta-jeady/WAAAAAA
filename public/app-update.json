@@ -1,0 +1,8 @@
+{
+  "currentVersion": "3.0.0",
+  "minVersion": "2.0.0",
+  "releaseDate": "2026-12-02",
+  "releaseNotes": "XB TUNNEL Pro v3.0.0 : Design Rose Pro, Mode SSH - Payload uniquement, support UDPGW 7300 & comptes SSH illimités.",
+  "downloadUrl": "https://github.com/meta-jeady/Vps/releases/latest",
+  "forceUpdate": false
+}

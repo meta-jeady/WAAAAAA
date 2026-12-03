@@ -1,0 +1,9 @@
+{
+  "id": "msg-20261202-0001",
+  "timestamp": "2026-12-02T12:00:00Z",
+  "priority": "high",
+  "title": "XB TUNNEL • Serveur SSH-Payload Actif",
+  "message": "Bienvenue sur XB TUNNEL Pro (Mode SSH - Payload uniquement). Connectez-vous avec votre compte SSH ou importez votre configuration chiffrée xbtunnel://.",
+  "actionLabel": "Voir les détails",
+  "actionUrl": "https://github.com/meta-jeady/Vps"
+}
